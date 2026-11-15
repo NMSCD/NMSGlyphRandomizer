@@ -5001,6 +5001,7 @@
         "Kekende Fellowship",
         "Kingdom of Kiov",
         "Kingdom of Liycitus",
+        "Koala Coalition",
         "Korvax Ascendancy",
         "Kosforr Travellers Guild",
         "Krillfederation Of Soviet Socialist Systems",
@@ -5036,6 +5037,7 @@
         "No Man's Sky Justice Society",
         "No Man's Sky Love",
         "OLDARIUM",
+        "ORE Obsidian Raven Empire",
         "Observers of the Galaxy",
         "Omega Expeditions",
         "Order of the All Consuming Star",
@@ -5082,6 +5084,7 @@
         "Synthwave Eternal",
         "Team Ragnarok",
         "TekCorp",
+        "Terran Nomenclature Protocol",
         "TetraCobalt Trading Company",
         "The Astrocasters",
         "The Atlas Association",
@@ -5135,6 +5138,7 @@
         "Typhon Empire",
         "UNITY",
         "Underworld Hub",
+        "Union of Pirate Clans (UPC)",
         "United Colonies of Central Euclid",
         "United Commonwealth",
         "United Corporate Alliance",
@@ -10045,6 +10049,12 @@
             "coordinates": "0813:007F:07C9:xxxx"
           }
         ],
+        "Koala Coalition": [
+          {
+            "name": "Iiwelsew Mass",
+            "coordinates": "07F8:0083:07FC:xxxx"
+          }
+        ],
         "Korvax Ascendancy": [
           {
             "name": "Atkastr Band",
@@ -10373,6 +10383,12 @@
           {
             "name": "Whyomni Shallows",
             "coordinates": "07FC:007C:07F7:xxxx"
+          }
+        ],
+        "ORE Obsidian Raven Empire": [
+          {
+            "name": "Xawinle",
+            "coordinates": "0EF0:0092:01F6:xxxx"
           }
         ],
         "Observers of the Galaxy": [
@@ -11207,6 +11223,12 @@
             "coordinates": "0CCD:0084:0CFB:XXXX"
           }
         ],
+        "Terran Nomenclature Protocol": [
+          {
+            "name": "Sogond Boundary",
+            "coordinates": "0E93:0078:061D:xxxx"
+          }
+        ],
         "TetraCobalt Trading Company": [
           {
             "name": "Fiskoki Sector",
@@ -11309,6 +11331,10 @@
           {
             "name": "Novski Terminus",
             "coordinates": "07ED:0082:0147:xxxx"
+          },
+          {
+            "name": "Pigarbyof Instability",
+            "coordinates": "0AAB:0081:0E09:xxxx"
           },
           {
             "name": "Sea of Baucosyx",
@@ -11903,6 +11929,12 @@
           {
             "name": "Viante Void",
             "coordinates": "0A65:006C:0EA1:xxxx"
+          }
+        ],
+        "Union of Pirate Clans (UPC)": [
+          {
+            "name": "Reksen Quadrant",
+            "coordinates": "0394:0082:0299:xxxx"
           }
         ],
         "United Colonies of Central Euclid": [
