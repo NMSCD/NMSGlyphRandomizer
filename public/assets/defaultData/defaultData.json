@@ -5095,6 +5095,7 @@
         "The Civilization Hub",
         "The Collective",
         "The Commonwealth of Saxia",
+        "The Constitutional Monarchy of Yokoso",
         "The Council of Kings",
         "The Crimson Arc",
         "The Elmhurst Hermitage",
@@ -11329,6 +11330,10 @@
             "coordinates": "09B7:0080:0E6D:xxxx"
           },
           {
+            "name": "Lelala Anomaly",
+            "coordinates": "0918:0081:0E6D:xxxx"
+          },
+          {
             "name": "Novski Terminus",
             "coordinates": "07ED:0082:0147:xxxx"
           },
@@ -11355,6 +11360,12 @@
           {
             "name": "Zexunggo Shallows",
             "coordinates": "09B8:0081:0E6E:xxxx"
+          }
+        ],
+        "The Constitutional Monarchy of Yokoso": [
+          {
+            "name": "Ryweanay Boundary",
+            "coordinates": "0465:0080:0D69:xxxx"
           }
         ],
         "The Council of Kings": [
