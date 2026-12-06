@@ -5078,6 +5078,7 @@
         "Solarion Imperium",
         "Solis Dominion",
         "Solus Imperium",
+        "Sovereign Republic of Imperial Systems",
         "Star Dweller Company",
         "Stream of P0ne",
         "Sumoha Starfleet",
@@ -11102,6 +11103,12 @@
           {
             "name": "Izvikaw Void",
             "coordinates": "0C96:0077:0CB2:xxxx"
+          }
+        ],
+        "Sovereign Republic of Imperial Systems": [
+          {
+            "name": "Riyani Expanse",
+            "coordinates": "07F6:007F:0809:xxxx"
           }
         ],
         "Star Dweller Company": [
