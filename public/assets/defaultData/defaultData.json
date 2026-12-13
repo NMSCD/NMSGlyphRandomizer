@@ -16004,6 +16004,7 @@
       "civilizations": [
         "Cafe 42",
         "InExCor",
+        "Kingdom Seekers",
         "UNITY"
       ],
       "regions": {
@@ -16029,6 +16030,12 @@
           {
             "name": "Ratrone Void",
             "coordinates": "0E2C:007E:0B5A:xxxx"
+          }
+        ],
+        "Kingdom Seekers": [
+          {
+            "name": "Espodiwe Cloud",
+            "coordinates": "0BA1:007E:0584:xxxx"
           }
         ],
         "UNITY": [
@@ -18902,6 +18909,10 @@
           {
             "name": "Mufryos Terminus",
             "coordinates": "0B39:0080:0235:xxxx"
+          },
+          {
+            "name": "Nommait Cluster",
+            "coordinates": "0B3A:0081:0233:XXXX"
           },
           {
             "name": "Uesswell Band",
